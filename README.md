@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Farid Ahmad 👋
 
-<!--
-**faridahmadnr/faridahmadnr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    Software Engineer focused on building clean, reliable, and user-centered web applications.
 
-Here are some ideas to get you started:
+    - 🌐 Portfolio: https://faridanr.com
+    - ✉️ Contact: [faridahmadnr@gmail.com](mailto:faridahmadnr@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    ---
+
+    #### Tech Stack
+
+    `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Node.js` · `PostgreSQL` · `Git`
+
+    ---
+
+    #### Currently
+    - Building and refining web products & personal projects
+    - Exploring modern frontend architecture and performance optimization
