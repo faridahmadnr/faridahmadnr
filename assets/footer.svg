@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" height="100">
-  <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#003B14"/>
-      <stop offset="50%" stop-color="#081C10"/>
-      <stop offset="100%" stop-color="#0D1117"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="100%" height="90">
+  <rect width="1200" height="90" fill="#0D1117" rx="8"/>
+  <rect x="1" y="1" width="1198" height="88" fill="none" stroke="#00FF41" stroke-opacity="0.25" stroke-width="1.5" rx="8"/>
 
-  <rect width="1200" height="100" fill="url(#footerBg)" rx="8"/>
-  <path d="M0,35 C250,0 500,70 750,30 C950,0 1100,50 1200,25 L1200,0 L0,0 Z" fill="#00FF41" fill-opacity="0.12"/>
-  <line x1="0" y1="98" x2="1200" y2="98" stroke="#00FF41" stroke-width="2" stroke-opacity="0.35"/>
+  <!-- Absurd Matrix / Hex / Binary background noise -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="12" fill="#00FF41">
+    <text x="32" y="28" opacity="0.14">0x0D11 10110100 01001101 0x7F 11001010 0xFF41 01010110 0x4A</text>
+    <text x="680" y="28" opacity="0.14">00110101 11100011 0x9C 01011001 0x1B 10010110 0x3E 11010010</text>
+    <text x="48" y="72" opacity="0.14">11010101 0x00 01001110 0x7A 10101010 0xFF 00111001 0xDEAD</text>
+    <text x="720" y="72" opacity="0.14">01011100 0xE2 11000101 0x41 10011001 0xBEEF 01101110</text>
+  </g>
+
+  <!-- Center terminal status -->
+  <text x="600" y="51" text-anchor="middle" fill="#00FF41" opacity="0.85" font-family="'Fira Code', Consolas, monospace" font-size="14" font-weight="600">
+    [PROCESS COMPLETED :: EXIT CODE 0 :: 0x00FF41 :: EOF]
+  </text>
 </svg>

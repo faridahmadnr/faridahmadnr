@@ -1,33 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="60%" stop-color="#081C10"/>
-      <stop offset="100%" stop-color="#003B14"/>
-    </linearGradient>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.15"/>
-      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#003B14" stop-opacity="0.2"/>
-    </linearGradient>
-  </defs>
+  <rect width="1200" height="220" fill="#0D1117" rx="8"/>
+  <rect x="1" y="1" width="1198" height="218" fill="none" stroke="#00FF41" stroke-opacity="0.28" stroke-width="1.5" rx="8"/>
 
-  <rect width="1200" height="220" fill="url(#bgGrad)" rx="8"/>
+  <!-- Absurd Matrix / Hex / Binary background noise -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="13" fill="#00FF41">
+    <text x="36" y="54" opacity="0.14">01001101 0x7F 10110100 0x0D11 11001010 0xFF41 01010110</text>
+    <text x="720" y="48" opacity="0.14">0x4A 00110101 11100011 0x9C 01011001 0x1B 10010110</text>
+    <text x="64" y="84" opacity="0.10">PID:4092  MEM:0x00FF41  TTY:pts/0  10101101 00101110</text>
+    <text x="810" y="88" opacity="0.10">01101110 0x3E 11010010 0x8A 01001011 10110001</text>
+    <text x="42" y="168" opacity="0.12">0xDEAD 10011010 0xBEEF 01010011 11001100 0x2F 01110101</text>
+    <text x="690" y="172" opacity="0.12">11010101 0x00 01001110 0x7A 10101010 0xFF 00111001</text>
+    <text x="120" y="198" opacity="0.16">[OK] 0x1A4F  10110111 01001001  chmod +x ./farid.sh  0x0F</text>
+    <text x="760" y="198" opacity="0.16">01011100 0xE2 11000101 0x41 10011001 :: EOF</text>
+  </g>
 
-  <!-- Subtle wave accent -->
-  <path d="M0,150 C240,210 480,100 720,160 C960,215 1100,130 1200,155 L1200,220 L0,220 Z" fill="url(#waveGrad)"/>
-  <path d="M0,175 C300,130 600,210 900,165 C1050,145 1140,170 1200,180 L1200,220 L0,220 Z" fill="#00FF41" fill-opacity="0.08"/>
-
-  <!-- Top border accent -->
-  <line x1="0" y1="2" x2="1200" y2="2" stroke="#00FF41" stroke-width="2" stroke-opacity="0.4"/>
+  <!-- Terminal top prompt -->
+  <text x="28" y="30" fill="#00FF41" opacity="0.75" font-family="'Fira Code', Consolas, monospace" font-size="13">
+    farid@linux:~$ ./init_profile.sh --mode=terminal --hex=0x00FF41
+  </text>
 
   <!-- Main Title -->
-  <text x="600" y="95" text-anchor="middle" fill="#00FF41" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="42" font-weight="700" letter-spacing="1">
+  <text x="600" y="106" text-anchor="middle" fill="#00FF41" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="42" font-weight="700" letter-spacing="1">
     Farid Ahmad Nur Rahman
   </text>
 
   <!-- Subtitle -->
-  <text x="600" y="138" text-anchor="middle" fill="#C9D1D9" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="18" font-weight="400">
+  <text x="600" y="144" text-anchor="middle" fill="#C9D1D9" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="18" font-weight="400">
     &gt;_ Software Engineering Student &amp; Web Developer
   </text>
 </svg>
