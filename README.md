@@ -84,9 +84,9 @@ farid@github:~$ _
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **[GPXShare](https://github.com/faridahmadnr/GPXShare)** | Platform berbagi dan menjelajahi rute lari unik berbasis GPX | React, TypeScript, Leaflet, Supabase | [GitHub](https://github.com/faridahmadnr/GPXShare) |
+| **[DjayaRoasters](https://github.com/faridahmadnr/DjayaRoasters)** | Website Djaya Roasters | Web App | [djayaroaster.duckdns.org](https://djayaroaster.duckdns.org/) |
 | **[portofolio](https://github.com/faridahmadnr/portofolio)** | Personal portfolio website | React, TypeScript, Tailwind CSS | [faridanr.com](https://faridanr.com) |
-
-<!-- TODO: tambah project lain di baris tabel di atas jika sudah siap -->
 
 <br/>
 
