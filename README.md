@@ -45,7 +45,7 @@ farid@github:~$ _
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,tailwind,nodejs,postgres,mysql,git,github,vite,vscode&theme=dark" alt="tech stack" />
+<img src="./assets/tech-stack.svg" alt="tech stack" width="100%" />
 
 </div>
 
