@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B14,100:00FF41&height=220&section=header&text=Farid%20Ahmad%20Nur%20Rahman&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=%3E_%20Software%20Engineering%20Student%20%26%20Web%20Developer&descSize=18&descColor=C9D1D9&descAlignY=58&animation=fadeIn" alt="header banner" width="100%" />
+<img src="./assets/header.svg" alt="header banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1000&color=00FF41&background=0D111700&center=true&vCenter=true&multiline=false&repeat=true&width=620&height=50&lines=Hi%2C+I'm+Farid+Ahmad+%F0%9F%91%8B;Software+Engineering+Student;Building+Clean+%26+Functional+Web+Apps;Turning+Ideas+Into+Code" alt="Typing SVG" />
@@ -15,8 +15,8 @@
 
 <a href="https://faridanr.com"><img src="https://img.shields.io/badge/PORTFOLIO-faridanr.com-00FF41?style=for-the-badge&logo=googlechrome&logoColor=0D1117&labelColor=0D1117" alt="Portfolio" /></a>
 <a href="mailto:faridahmadnr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-faridahmadnr%40gmail.com-00FF41?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=0D1117" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/farid-ahmad-492296322/"><img src="https://img.shields.io/badge/LINKEDIN-connect-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=0D1117" alt="LinkedIn" /></a>
 <!-- TODO: uncomment & replace USERNAME after you send me your links
-<a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-connect-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=0D1117" alt="LinkedIn" /></a>
 <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-follow-00FF41?style=for-the-badge&logo=instagram&logoColor=00FF41&labelColor=0D1117" alt="Instagram" /></a>
 -->
 
@@ -110,6 +110,6 @@ farid@github:~$ _
 Open to collaboration, internships, and interesting web projects.
 Reach me at **[faridahmadnr@gmail.com](mailto:faridahmadnr@gmail.com)** or visit **[faridanr.com](https://faridanr.com)**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B14,100:0D1117&height=120&section=footer" alt="footer" width="100%" />
+<img src="./assets/footer.svg" alt="footer" width="100%" />
 
 </div>
