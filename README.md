@@ -69,8 +69,8 @@ farid@github:~$ _
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=faridahmadnr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faridahmadnr&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+<img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" />
 
 <br/>
 
@@ -82,24 +82,11 @@ farid@github:~$ _
 
 ## `> ./featured-projects`
 
-<div align="center">
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **[portofolio](https://github.com/faridahmadnr/portofolio)** | Personal portfolio website | React, TypeScript, Tailwind CSS | [faridanr.com](https://faridanr.com) |
 
-<a href="https://github.com/faridahmadnr/portofolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=faridahmadnr&repo=portofolio&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="portofolio" />
-</a>
-
-<!-- TODO: uncomment & replace REPO_NAME_2 / REPO_NAME_3 after you send me the repos
-<a href="https://github.com/faridahmadnr/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=faridahmadnr&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="REPO_NAME_2" />
-</a>
-<a href="https://github.com/faridahmadnr/REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=faridahmadnr&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="REPO_NAME_3" />
-</a>
--->
-
-</div>
-
-> **portofolio** — Personal portfolio website built with React, TypeScript, and Tailwind CSS. → [faridanr.com](https://faridanr.com)
+<!-- TODO: tambah project lain di baris tabel di atas jika sudah siap -->
 
 <br/>
 
